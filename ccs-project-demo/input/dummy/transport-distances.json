@@ -1,0 +1,15 @@
+{
+  "source": {
+    "name": "Industrial Cluster Mongstad",
+    "type": "onshore",
+    "coordinates": {"lat": 60.81, "lon": 5.03}
+  },
+  "storage": {
+    "name": "Demo Storage Site Alpha",
+    "type": "offshore",
+    "coordinates": {"lat": 61.15, "lon": 3.50}
+  },
+  "distance_km": 120,
+  "water_depth_m": 100,
+  "data_source": "Dummy data for demonstration"
+}
