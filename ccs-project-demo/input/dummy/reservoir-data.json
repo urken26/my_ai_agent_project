@@ -1,0 +1,11 @@
+{
+  "name": "Demo Storage Site Alpha",
+  "formation": "Utsira Formation",
+  "depth_m": 800,
+  "porosity_fraction": 0.35,
+  "permeability_mD": 2000,
+  "initial_pressure_bar": 80,
+  "temperature_C": 35,
+  "gross_capacity_Mt": 100,
+  "data_source": "Dummy data for demonstration"
+}

@@ -1,0 +1,12 @@
+{
+  "annual_volume_Mt": 1.5,
+  "ramp_up_years": 2,
+  "plateau_years": 20,
+  "total_volume_Mt": 30,
+  "sources": [
+    {"name": "Refinery", "volume_Mt_per_year": 1.0},
+    {"name": "Cement plant", "volume_Mt_per_year": 0.5}
+  ],
+  "capture_rate_percent": 90,
+  "data_source": "Dummy data for demonstration"
+}
